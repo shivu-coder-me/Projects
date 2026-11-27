@@ -1,0 +1,117 @@
+
+/* Basic page setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0b0b12;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* Calculator main box */
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    padding: 25px;
+    background: #15151f;
+    border: 1px solid #29293b;
+    border-radius: 22px;
+    box-shadow: 0 0 35px rgba(139, 92, 246, 0.12);
+}
+
+/* Heading */
+h1 {
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 22px;
+    color: #c4b5fd;
+}
+
+/* Display screen */
+#display {
+    width: 100%;
+    height: 75px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #303044;
+    border-radius: 12px;
+    background: #0b0b12;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: right;
+    outline: none;
+}
+
+/* Button grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* All buttons */
+button {
+    height: 58px;
+    border: 1px solid #303044;
+    border-radius: 12px;
+    background: #222231;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #35354a;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* Special buttons */
+.special {
+    background: #39243d;
+    color: #f0abfc;
+}
+
+.operator {
+    background: #292044;
+    color: #c4b5fd;
+}
+
+/* Equals button */
+.equals {
+    grid-row: span 2;
+    height: auto;
+    background: #7c3aed;
+    border-color: #7c3aed;
+    font-size: 25px;
+}
+
+.equals:hover {
+    background: #8b5cf6;
+}
+
+/* Zero button */
+.zero {
+    grid-column: span 2;
+}
+
+/* Footer */
+.calculator p {
+    margin-top: 20px;
+    color: #85859c;
+    text-align: center;
+    font-size: 12px;
+}
